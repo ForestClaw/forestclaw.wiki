@@ -9,7 +9,7 @@ grids which are stored as leaves in a forest of quad- or octrees.  The basic ada
 algorithm that we use does not differ in any fundamental way from that proposed by Berger and 
 Oliger (JCP, 1984).
 
-The name "ForestClaw" derives from the use of a "forest-of-octrees" paradigm in p4est, and the original set of solvers from the [[http://www.clawpack.org|ClawPack]] family of solvers for hyperbolic systems of conservations laws (CLAW = Conservation LAW).
+The name "ForestClaw" derives from the use of a "forest-of-octrees" paradigm in p4est, and the original set of solvers from the `ClawPack <http://www.clawpack.org>`_ family of solvers for hyperbolic systems of conservations laws (CLAW = Conservation LAW).
 
 ## ForestClaw library
 
