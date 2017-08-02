@@ -6,17 +6,17 @@ examples, see the directory `forestclaw/applications`.
 Once you have built ForestClaw, you will need to be sure the you can locate the executables from within the 
 applications directories.  To find the executables, set the following environment variable ::
     
-    (bash) % export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
+    $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
 
 To run the scalar advection example ``swirl``  **serial**, navigate to the application directory and run the example ::
 
-    (bash) ~/fclaw-code (master) % cd $FCLAW/forestclaw/applications/clawpack/advection/2d/swirl
-    (bash) ~/.../advection/2d/swirl (master) % $FCLAW_BIN/swirl
+    $ cd $FCLAW/forestclaw/applications/clawpack/advection/2d/swirl
+    $ $FCLAW_BIN/swirl
 
 To run the ``swirl`` example in parallel, do the following ::
 
-    (bash) ~/fclaw-code (master) % cd $FCLAW/forestclaw/applications/clawpack/advection/2d/swirl
-    (bash) ~/.../advection/2d/swirl (master) % mpirun -n 4 $FCLAW_BIN/swirl
+    $ cd $FCLAW/forestclaw/applications/clawpack/advection/2d/swirl
+    $ mpirun -n 4 $FCLAW_BIN/swirl
 
 
 These commands will run the ``swirl`` example, using the default options in the ``fclaw_options.ini`` file.  
