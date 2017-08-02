@@ -49,4 +49,4 @@ For the instructions below, we assume that you have an environment variable ``FC
 
     (bash) ~/fclaw-code/forestclaw-build % make install   
 
-This will install executables in the ``$FCLAW/forestclaw-build/local/bin`` directory.
+    This will install executables in the ``$FCLAW/forestclaw-build/local/bin`` directory.
