@@ -1,0 +1,63 @@
+For the instructions below, we assume that you have an environment variable ``FCLAW`` that points to  a super-directory containing your ForestClaw source code and build directories.   
+
+   Example : Create the ``FCLAW`` environment variable in bash ::
+
+   (bash) ~ % export FCLAW=~/fclaw-code   # needed to navigate installation instructions below.
+
+   The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used here to conveniently describe build      instructions.
+
+1. Clone the ForestClaw source code with one of the the following commands.
+
+    a. Try this ::
+
+        (bash) ~ % cd $FCLAW
+        (bash) ~/fclaw-code % git clone git@bitbucket.org:donnaaboise/forestclaw.git
+
+    b.  or this ::
+
+        (bash) ~ % cd $FCLAW
+        (bash) ~/fclaw-code % git clone https://YOUR_USER_NAME@bitbucket.org/donnaaboise/forestclaw.git
+
+    where `YOUR_USER_NAME` is your BitBucket user name. 
+
+    You may be prompted for your password, depending on how you have set up your access to BitBucket.
+
+2. Clone and initialize ``p4est`` and ``sc`` submodules ::
+
+    (bash) ~/fclaw-code % cd forestclaw/
+    (bash) ~/fclaw-code/forestclaw (master) % git submodule init   
+    (bash) ~/fclaw-code/forestclaw (master) % git submodule update
+ 
+3.  Run ``bootstrap`` to create configuration files ::
+
+    (bash) ~/fclaw-code/forestclaw (master) % ./bootstrap  
+
+ 
+4.  Create build directory ::
+
+    (bash) ~/fclaw-code/forestclaw (master) % cd $FCLAW
+    (bash) ~/fclaw-code % mkdir forestclaw-build    
+    (bash) ~/fclaw-code % cd forestclaw-build
+
+ 
+5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  
+
+   a. Configure for a **serial** build (no MPI required) ::
+
+      (bash) ~/fclaw-code/forestclaw-build % ../forestclaw/configure --enable-debug --without-blas --enable-clawpack CXXFLAGS="-O2  -Wall"  CFLAGS="-O2  -Wall -std=c99" FFLAGS="-O2  -cpp" FCFLAGS="-O2  -cpp" --disable-shared
+
+   b. Configure for a **parallel** build (requires MPI) ::
+
+      (bash) ~/fclaw-code/forestclaw-build % ../forestclaw/configure --enable-debug --enable-mpi --without-blas --enable-clawpack CXXFLAGS="-O2  -Wall"  CFLAGS="-O2  -Wall -std=c99" FFLAGS="-O2  -cpp" FCFLAGS="-O2  -cpp" --disable-shared
+
+
+6.  Build ForestClaw ::
+
+    (bash) ~/fclaw-code/forestclaw-build % make -j4 V=0    # uses four processors, no verbose output
+
+
+7. Install ForestClaw ::
+
+    (bash) ~/fclaw-code/forestclaw-build % make install   
+
+    This will install executables in the ``$FCLAW/forestclaw-build/local/bin`` directory.
