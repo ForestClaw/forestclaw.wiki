@@ -3,7 +3,7 @@ ForestClaw produces output for a variety of visualization tools.
 - To visual using Lawrence Livermore's VisIt platform, or Kit-ware's ParaView, create VTK output using the ``vtk`` 
   option.  To create VTK output, use the following options::
 
-    (bash) ~/.../advection/2d/swirl (master) % $FCLAW_BIN/swirl --user:claw-version=4 --clawpack46:vtk-out=T
+    $ $FCLAW_BIN/swirl --user:claw-version=4 --clawpack46:vtk-out=T
 
     A similar command can be used to run using the Clawpack 5.0 solver. 
 
