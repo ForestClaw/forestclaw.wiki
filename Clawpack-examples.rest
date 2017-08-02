@@ -6,6 +6,7 @@ examples, see the directory `forestclaw/applications`.
 Once you have built ForestClaw, you will need to be sure the you can locate the executables from within the 
 applications directories.  To find the executables, set the following environment variable ::
     
+    $ export FCLAW=~/fclaw-code   # needed to navigate example instructions
     $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
 
 To run the scalar advection example ``swirl``  **serial**, navigate to the application directory and run the example ::
