@@ -6,21 +6,10 @@ For the instructions below, we assume that you have an environment variable ``FC
 
    The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used here to conveniently describe build      instructions.
 
-1. Clone the ForestClaw source code with one of the the following commands.
-
-    a. Try this ::
+1. Clone the ForestClaw source code ::
 
         (bash) ~ % cd $FCLAW
-        (bash) ~/fclaw-code % git clone git@bitbucket.org:donnaaboise/forestclaw.git
-
-    b.  or this ::
-
-        (bash) ~ % cd $FCLAW
-        (bash) ~/fclaw-code % git clone https://YOUR_USER_NAME@bitbucket.org/donnaaboise/forestclaw.git
-
-    where `YOUR_USER_NAME` is your BitBucket user name. 
-
-    You may be prompted for your password, depending on how you have set up your access to BitBucket.
+        (bash) ~/fclaw-code % git clone git@github.com:ForestClaw/forestclaw.git
 
 2. Clone and initialize ``p4est`` and ``sc`` submodules ::
 
