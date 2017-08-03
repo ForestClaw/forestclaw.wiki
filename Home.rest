@@ -1,6 +1,6 @@
 `ForestClaw <http://www.forestclaw.org>`_ is a parallel library for solving PDEs on dynamic
 adaptive quadtree or octree meshes.  Based on the highly scalable `p4est <http://www.p4est.org>`_ quadtree/octree 
-meshing library, ForestClaw can take advantage of distributed parallelism on desktops, clusters, as well as supercomputers.  Individual solvers can also take advantage of on-node parallelism through OpenMP, or other such shared memory options.
+meshing library, ForestClaw can take advantage of distributed parallelism on desktops, clusters, as well as supercomputers.  
 
 A distinguishing feature of ForestClaw is the fact that the multi-resolution grid hierarchy 
 is not stored as overlapping, nested grids as is conventionally done in block-structured 
@@ -9,7 +9,7 @@ grids which are stored as leaves in a forest of quad- or octrees.  The basic ada
 algorithm that we use does not differ in any fundamental way from that proposed by Berger and 
 Oliger (JCP, 1984).
 
-The name "ForestClaw" derives from the use of a "forest-of-octrees" paradigm in p4est, and the original set of solvers from the `ClawPack <http://www.clawpack.org>`_ family of solvers for hyperbolic systems of conservations laws (CLAW = Conservation LAW).
+The name "ForestClaw" derives from the use of a "forest-of-octrees" paradigm in p4est, and the original set of solvers from the `ClawPack <http://www.clawpack.org>`_ family of solvers for hyperbolic systems of conservations laws (CLAW = Conservation LAW).   However, ForestClaw can be completely customized to include any type of solvers suitable for logically Cartesian meshes.   Users can create their own grid type, and solver type, and still take complete advantage  of the generic adaptive infrastructure layer provided by ForestClaw.  
 
 ForestClaw library
 ------------------
@@ -27,4 +27,3 @@ ForestClaw licensing
 ForestClaw is free software under a BSD-style license (see COPYING). The p4est library is 
 released under the GPL 2.0 (or later).  As it is generally linked with the forestclaw code, 
 binary distribution falls under GPL as well.
-
