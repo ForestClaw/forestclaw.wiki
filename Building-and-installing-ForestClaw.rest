@@ -32,13 +32,11 @@ For the instructions below, we assume that you have an environment variable ``FC
    a. Configure for a **serial** build (no MPI required) ::
 
       $ cd $FCLAW/forestclaw-build
-      $ ../forestclaw/configure --enable-debug --without-blas --enable-clawpack CXXFLAGS="-O2  -Wall"  CFLAGS="-O2  -Wall -std=c99" FFLAGS="-O2  -cpp" FCFLAGS="-O2  -cpp" --disable-shared
-
+      $ ../forestclaw/configure --enable-clawpack
    b. Configure for a **parallel** build (requires MPI) ::
 
       $ cd $FCLAW/forestclaw-build
-      $ ../forestclaw/configure --enable-debug --enable-mpi --without-blas --enable-clawpack CXXFLAGS="-O2  -Wall"  CFLAGS="-O2  -Wall -std=c99" FFLAGS="-O2  -cpp" FCFLAGS="-O2  -cpp" --disable-shared
-
+      $ ../forestclaw/configure --enable-mpi ---enable-clawpack
 
 6.  Build ForestClaw ::
 
