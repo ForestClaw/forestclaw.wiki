@@ -19,9 +19,7 @@ The core routines in ForestClaw manage the user input options, initial meshing a
 ForestClaw extensions
 ---------------------
 
-ForestClaw is extended both with customized patches, and solvers.   Currently, ForestClaw has built in support for leaf patches which store data in cell centered finite volume fixed sized grids.  These "clawpatches" are designed to work with solvers from Clawpack.  
-
-Currently, ForestClaw has been extended with the ClawPack 4.x, Clawpack 5.0 and GeoClaw solvers for hyperbolic conservation laws.  See `ClawPack <http://www.clawpack.org>`_ for more details on the family of ClawPack solvers.
+ForestClaw is extended both with customized patches, and solvers.   Currently, ForestClaw has built in support for leaf patches which store data in cell centered finite volume fixed sized grids.  These "clawpatches" are designed to work with solvers from the extensions ClawPack 4.x, ClawPack 5.0  and GeoClaw solvers for hyperbolic conservation laws.  See `ClawPack <http://www.clawpack.org>`_ for more details on the family of ClawPack solvers.
 
 ForestClaw licensing
 --------------------
