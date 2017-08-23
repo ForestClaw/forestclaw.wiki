@@ -12,7 +12,7 @@ To see that you have Git, try the following :
 
 **Git** ::
 
-    (bash) ~ % git --version
+    $ git --version
     git version 2.12.2
 
 GNU build tools
@@ -25,28 +25,28 @@ To check that you have these, try the following
 
 **autoconf** ::
 
-    (bash) ~ % autoconf --version
+    $ autoconf --version
     autoconf (GNU Autoconf) 2.69
     ...
 
 |
 **automake** ::
 
-    (bash) ~ % automake --version
+    $ automake --version
     automake (GNU automake) 1.15.1
     ...
 
 |
 **libtool**  ::
 
-    (bash) ~ % libtool --version
+    $ libtool --version
     libtool (GNU libtool) 2.4.6
     ...
 
 |
 **make** ::
 
-    (bash) ~ % make --version
+    $ make --version
     GNU Make 4.2.1
 
 If you are missing any of these tools, install them using Homebrew or Macports (OSX) or another package manager for your operating system.  
@@ -59,17 +59,17 @@ Compile options below are for the **GNU** suite of compilers, so if you use a di
 
 **gcc** ::
 
-    (bash) ~ % gcc --version
+    $ gcc --version
     gcc (MacPorts gcc6 6.3.0_2) 6.3.0
 
 **g++** ::
 
-    (bash) ~ % g++ --version
+    $ g++ --version
     g++ (MacPorts gcc6 6.3.0_2) 6.3.0
 
 **gfortran** ::
 
-    (bash) ~ % gfortran --version
+    $ gfortran --version
     GNU Fortran (MacPorts gcc6 6.3.0_2) 6.3.0
 
 
@@ -83,28 +83,28 @@ Fortran 77 and Fortran 90.  These are typically named ``mpicc``, ``mpicxx``, ``m
 
 **mpicc**  ::
 
-    (bash) ~ % mpicc --version
+    $ mpicc --version
     gcc-mp-6 (MacPorts gcc6 6.3.0_2) 6.3.0
     ...
 
 |
 **mpicxx** ::
 
-    (bash) ~ % mpicxx --version
+    $ mpicxx --version
     g++-mp-6 (MacPorts gcc6 6.3.0_2) 6.3.0
     ....
 
 |
 **mpif77** ::
 
-    (bash) ~ % mpif77 --version
+    $ mpif77 --version
     GNU Fortran (MacPorts gcc6 6.3.0_2) 6.3.0
     ....
 
 |
 **mpif90** ::
 
-    (bash) ~ % mpif90 --version
+    $ mpif90 --version
     GNU Fortran (MacPorts gcc6 6.3.0_2) 6.3.0
     ....
 
@@ -121,39 +121,39 @@ OSX (MacPorts)
 **************
 Many Unix-like tools can be obtained through the `MacPorts <http://www.macports.org>`_ package manager.  For example, once you have installed MacPorts, you can obtain the above tools using the following commands::
 
-    (bash) ~ % sudo port install git
+    $ sudo port install git
 
-    (bash) ~ % sudo port install automake
+    $ sudo port install automake
 
-    (bash) ~ % sudo port install autoconf
+    $ sudo port install autoconf
 
-    (bash) ~ % sudo port install libtool
+    $ sudo port install libtool
 
 To install **GNU** compilers and MPI, you first need to install the relevant tools, and then *select* them.   To install
 `gcc` and related dependencies, do the following::
 
-    (bash) ~ % sudo port install gcc6
-    (bash) ~ % sudo port select --list gcc
+    $ sudo port install gcc6
+    $ sudo port select --list gcc
     Available versions for gcc:
     	mp-gcc6 
 	none (active)
-    (bash) ~ % sudo port select gcc mp-gcc6
+    $ sudo port select gcc mp-gcc6
     Selecting 'mp-gcc6' for 'gcc' succeeded. 'mp-gcc6' is now active.
-    (bash) ~ % sudo port select --list gcc
+    $ sudo port select --list gcc
     Available versions for gcc:
 	mp-gcc6 (active)
 	none
 
 A similar procedure can be used for installing the MPI library MPICH::
 
-    (bash) ~ % sudo port install mpich-gcc6
-    (bash) ~ % sudo port select --list mpi
+    $ sudo port install mpich-gcc6
+    $ sudo port select --list mpi
     Available versions for mpi:
 	mpich-gcc6-fortran
 	none (active)
-    (bash) ~ % sudo port select mpi mpich-gcc6-fortran
+    $ sudo port select mpi mpich-gcc6-fortran
     Selecting 'mpich-gcc6-fortran' for 'mpi' succeeded. 'mpich-gcc6-fortran' is now active.
-    (bash) ~ % sudo port select --list mpi
+    $ sudo port select --list mpi
     Available versions for mpi:
 	mpich-gcc6-fortran (active)
 	none
@@ -162,4 +162,4 @@ To check that you have everything installed correctly, go through the above chec
 
 OSX (Homebrew)
 **************
-(If you are familiar with Homebrew installation, please feel free to edit this section)
+If you are familiar with Homebrew installation, please feel free to edit this section.
