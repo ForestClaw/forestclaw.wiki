@@ -136,12 +136,15 @@ To install **GNU** compilers and MPI, you first need to install the relevant too
 `gcc` and related dependencies, do the following::
 
     $ sudo port install gcc6
+
     $ sudo port select --list gcc
     Available versions for gcc:
     	mp-gcc6 
 	none (active)
+
     $ sudo port select gcc mp-gcc6
     Selecting 'mp-gcc6' for 'gcc' succeeded. 'mp-gcc6' is now active.
+
     $ sudo port select --list gcc
     Available versions for gcc:
 	mp-gcc6 (active)
@@ -150,12 +153,15 @@ To install **GNU** compilers and MPI, you first need to install the relevant too
 A similar procedure can be used for installing the MPI library MPICH::
 
     $ sudo port install mpich-gcc6
+
     $ sudo port select --list mpi
     Available versions for mpi:
 	mpich-gcc6-fortran
 	none (active)
+
     $ sudo port select mpi mpich-gcc6-fortran
     Selecting 'mpich-gcc6-fortran' for 'mpi' succeeded. 'mpich-gcc6-fortran' is now active.
+
     $ sudo port select --list mpi
     Available versions for mpi:
 	mpich-gcc6-fortran (active)
