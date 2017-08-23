@@ -1,4 +1,4 @@
-*This section is for those users who are not familiar wth Git, GNU AutoMake tools, MPI, or are unsure whether you have the correct compilers installed (Hint : you need both a C/C++ compiler and a Fortran/F90 compiler).  If you are confident that you have working versions of all of these tools, you can skip this section.*
+*This section is for those users who are not familiar wth Git, GNU AutoMake tools, MPI, or are unsure if they have the correct compilers installed (Hint : you need both a C/C++ compiler and a Fortran/F90 compiler).  If you are confident that you have working versions of all of these tools, you can skip this section.*
 
 The installation instructions below are for **Linux/OSX** operating systems, and so all commands are assumed to be at a shell prompt.  For example ::
 
@@ -56,7 +56,7 @@ If you are missing any of these tools, install them using Homebrew or Macports (
 
 Compilers (serial build)
 ========================
-To compile ForestClaw, you will need C, C++ and Fortran compilers.  If you are planning on a serial build, you need to have a C, C++, Fortran and Fortran 90 compilers.  A common set of compiler suite are the **GNU* suite of compilers.  
+To compile ForestClaw, you will need C, C++ and Fortran compilers.  If you are planning on a serial build, you need to have a C, C++, Fortran and Fortran 90 compilers.  A common set of compiler suite are the **GNU** suite of compilers.  
 
 Compile options below are for the **GNU** suite of compilers, so if you use a different compiler, you may have to adapt compiler flags (specified as command line arguments to ``configure`` command) to your compiler.
 
