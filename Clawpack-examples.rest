@@ -9,7 +9,7 @@ applications directories.  To find the executables, set the following environmen
     $ export FCLAW=~/fclaw-code   # needed to navigate example instructions
     $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
 
-To run the scalar advection example ``swirl``  **serial**, navigate to the application directory and run the example ::
+To run the scalar advection example ``swirl``  in **serial**, navigate to the application directory and run the example ::
 
     $ cd $FCLAW/forestclaw/applications/clawpack/advection/2d/swirl
     $ $FCLAW_BIN/swirl
