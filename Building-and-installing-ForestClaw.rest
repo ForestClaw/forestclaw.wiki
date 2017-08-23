@@ -1,6 +1,6 @@
-For the instructions below, we assume that you have an environment variable ``FCLAW`` that points to  a super-directory containing your ForestClaw source code and build directories. ::  
+For the instructions below, we assume that you have an environment variable ``FCLAW`` that points to  a super-directory containing your ForestClaw source code and build directories.  
 
-   Example : Create the ``FCLAW`` environment variable in bash that points to a super-directory where you will clone the ForestClaw repository ::
+Example : Create the ``FCLAW`` environment variable in bash that points to a super-directory where you will clone the ForestClaw repository ::
 
    $ export FCLAW=~/fclaw-code   # needed to navigate installation instructions below.
 
