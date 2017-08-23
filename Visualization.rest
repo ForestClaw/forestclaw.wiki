@@ -5,7 +5,7 @@ ForestClaw produces output for a variety of visualization tools.
 
     $ $FCLAW_BIN/swirl --user:claw-version=4 --clawpack46:vtk-out=T
 
-    A similar command can be used to run using the Clawpack 5.0 solver. 
+  A similar command can be used to run using the Clawpack 5.0 solver. 
 
 - Matlab and Python Matplotlib visualization tools are available and require the Clawpack Visualization package 
   VisClaw.   See `ClawPack <http://www.clawpack.org>`_.
