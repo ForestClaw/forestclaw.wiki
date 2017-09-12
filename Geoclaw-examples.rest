@@ -1,0 +1,31 @@
+GeoClaw, a module in the Clawpack suite of tools, is designed for solving depth-averaged 
+flows arising from geophysical flow problems.  Problems which have been successfully modeled
+using GeoClaw include tsunami modeling, debris flows, landslides, dam break problems, flooding, 
+and storm surges.   
+
+The ForestClaw extension of GeoClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
+Here are notable features of the GeoClaw extension of ForestClaw. 
+
+    * The Python script `setrun.py` is  used to specify regions, topo files, gauges and 
+    specific GeoClaw physical parameters.
+
+    * The configuration file 'fclaw_options.ini' is used to specify the time stepping, refinement levels, and GeoClaw numerical parameters.  
+
+Once you have built ForestClaw, you will need to be sure the you can locate the
+executables from within the  applications directories.  To find the executables, set the
+following environment variable ::
+    
+    $ export FCLAW=~/fclaw-code   # needed to navigate example instructions
+    $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
+
+To run the GeoClaw example ``bowl_radial``  in **serial**, navigate to the application directory and run the example ::
+
+    $ cd $FCLAW/forestclaw/applications/geoclaw/bowl_radial/bowl
+    $ $FCLAW_BIN/bowl
+
+To run the ``bowl`` example in parallel, do the following ::
+
+    $ cd $FCLAW/forestclaw/applications/geoclaw/bowl_radial/bowl
+    $ mpirun -n 4 $FCLAW_BIN/bowl
+
+These commands will run the ``bowl`` example, using the default options in the ``fclaw_options.ini`` file.  
