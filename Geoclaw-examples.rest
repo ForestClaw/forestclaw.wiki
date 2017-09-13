@@ -6,8 +6,8 @@ and storm surges.
 The GeoClaw extension of ForestClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
 Here are notable features of the GeoClaw extension of ForestClaw. ::
 
-    * Relevant GeoClaw routines from the Clawpack suite of packages are included with the 
-      standard ForestClaw installation.  
+* Relevant GeoClaw routines from the Clawpack suite of packages are included with the 
+  standard ForestClaw installation.  
 
     * To visualization the results, we use the VisClaw and PyClaw modules from Clawpack. 
 
