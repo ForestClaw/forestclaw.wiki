@@ -27,7 +27,7 @@ Example : Create the ``FCLAW`` environment variable in bash that points to a sup
     $ cd $FCLAW
     $ mkdir forestclaw-build    
 
-5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  
+5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  To build the GeoClaw example, see ``GeoClaw examples``. 
 
    a. Configure for a **serial** build (no MPI required) ::
 

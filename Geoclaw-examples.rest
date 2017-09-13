@@ -3,17 +3,30 @@ flows arising from geophysical flow problems.  Problems which have been successf
 using GeoClaw include tsunami modeling, debris flows, landslides, dam break problems, flooding, 
 and storm surges.   
 
-The ForestClaw extension of GeoClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
-Here are notable features of the GeoClaw extension of ForestClaw.  
+The GeoClaw extension of ForestClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
+Here are notable features of the GeoClaw extension of ForestClaw. ::
 
-    * You do not need to have  a compiled version of GeoClaw from the Clawpack suite of packages - ForestClaw includes copies of all relevant GeoClaw routines.
+    * Relevant GeoClaw routines from the Clawpack suite of packages are included with the standard ForestClaw installation.  
 
-    * You will, however, want the VisClaw and PyClaw modules for visualization.  
+    * To visualization the results, we use the VisClaw and PyClaw modules from Clawpack. 
 
     * The Python script `setrun.py` is  used to specify regions, topo files, gauges and 
     specific GeoClaw physical parameters.
 
     * The configuration file 'fclaw_options.ini' is used to specify the time stepping, refinement levels, output style and GeoClaw numerical parameters.  
+
+To build ForestClaw with the GeoClaw extension, you need to configure your build with the following configure flags ::
+
+   a. Configure for a **serial** build (no MPI required) ::
+
+      $ cd forestclaw-build
+      $ ../forestclaw/configure --enable-geoclaw
+   b. Configure for a **parallel** build (requires MPI) ::
+
+      $ cd forestclaw-build
+      $ ../forestclaw/configure --enable-mpi ---enable-geoclaw
+
+Building and installing ForestClaw proceeds as described in earlier instructions.
 
 Once you have built ForestClaw, you will need to be sure the you can locate the
 executables from within the  applications directories.  To find the executables, set the
@@ -40,7 +53,8 @@ To run the ``bowl`` example in parallel, do the following ::
 
 These commands will run the ``bowl`` example, using the default options in the ``fclaw_options.ini`` file.  
 
-### Visualization
+Visualization
+-------------
 
 The solution can be visualized using the VisClaw package.  To create the visualization files
 that can be viewed in a web browser, use the command  ::
