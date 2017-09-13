@@ -4,7 +4,7 @@ Example : Create the ``FCLAW`` environment variable in bash that points to a sup
 
    $ export FCLAW=~/fclaw-code   # needed to navigate installation instructions below.
 
-   The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used here to conveniently describe build      instructions.
+The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used here to conveniently describe build      instructions.
 
 1. Clone the ForestClaw source code ::
 
