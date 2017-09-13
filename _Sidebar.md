@@ -6,4 +6,6 @@
 
 [[Clawpack examples]]
 
+[[Geoclaw examples]]
+
 [[Visualization]]

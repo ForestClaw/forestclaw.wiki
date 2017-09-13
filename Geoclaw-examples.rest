@@ -4,12 +4,16 @@ using GeoClaw include tsunami modeling, debris flows, landslides, dam break prob
 and storm surges.   
 
 The ForestClaw extension of GeoClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
-Here are notable features of the GeoClaw extension of ForestClaw. 
+Here are notable features of the GeoClaw extension of ForestClaw.  
+
+    * You do not need to have  a compiled version of GeoClaw from the Clawpack suite of packages - ForestClaw includes copies of all relevant GeoClaw routines.
+
+    * You will, however, want the VisClaw and PyClaw modules for visualization.  
 
     * The Python script `setrun.py` is  used to specify regions, topo files, gauges and 
     specific GeoClaw physical parameters.
 
-    * The configuration file 'fclaw_options.ini' is used to specify the time stepping, refinement levels, and GeoClaw numerical parameters.  
+    * The configuration file 'fclaw_options.ini' is used to specify the time stepping, refinement levels, output style and GeoClaw numerical parameters.  
 
 Once you have built ForestClaw, you will need to be sure the you can locate the
 executables from within the  applications directories.  To find the executables, set the
@@ -18,14 +22,28 @@ following environment variable ::
     $ export FCLAW=~/fclaw-code   # needed to navigate example instructions
     $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
 
-To run the GeoClaw example ``bowl_radial``  in **serial**, navigate to the application directory and run the example ::
+For the following, we will use the example ``bowl_radial``, which can be found in the
+``forestclaw/applications/geoclaw/bowl_radial'' directory.   Before running this example,
+we must first run the python script that creates input files for GeoClaw routines.  To do
+this, run ::
 
-    $ cd $FCLAW/forestclaw/applications/geoclaw/bowl_radial/bowl
+    $ cd $FCLAW/forestclaw/applications/geoclaw/bowl_radial
+    $ python make_data.py      # equivalent to 'make data`, used by GeoClaw
+
+Then, to run the GeoClaw ``bowl_radial``  in **serial**, navigate to the application directory and run the example ::
+
     $ $FCLAW_BIN/bowl
 
 To run the ``bowl`` example in parallel, do the following ::
 
-    $ cd $FCLAW/forestclaw/applications/geoclaw/bowl_radial/bowl
     $ mpirun -n 4 $FCLAW_BIN/bowl
 
 These commands will run the ``bowl`` example, using the default options in the ``fclaw_options.ini`` file.  
+
+### Visualization
+
+The solution can be visualized using the VisClaw package.  To create the visualization files
+that can be viewed in a web browser, use the command  ::
+
+    $ python make_plots.py     # Equivalent to 'make plots' in VisClaw.
+
