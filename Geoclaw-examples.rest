@@ -6,13 +6,13 @@ and storm surges.
 The GeoClaw extension of ForestClaw uses most of the main GeoClaw single grid routines, but replaces the adaptive mesh infrastructure with the ForestClaw quadtree infrastructure.  
 Here are notable features of the GeoClaw extension of ForestClaw. ::
 
-  * Relevant GeoClaw routines from the Clawpack suite of packages are included with the 
-    standard ForestClaw installation.  
-  * To visualization the results, we use the VisClaw and PyClaw modules from Clawpack. 
-  * The Python script `setrun.py` is  used to specify regions, topo files, gauges and
-    specific GeoClaw physical parameters.
-  * The configuration file 'fclaw_options.ini' is used to specify the time stepping, 
-    refinement levels, output style and GeoClaw numerical parameters.  
+* Relevant GeoClaw routines from the Clawpack suite of packages are included with the 
+  standard ForestClaw installation.  
+* To visualization the results, we use the VisClaw and PyClaw modules from Clawpack. 
+* The Python script `setrun.py` is  used to specify regions, topo files, gauges and
+  specific GeoClaw physical parameters.
+* The configuration file 'fclaw_options.ini' is used to specify the time stepping, 
+  refinement levels, output style and GeoClaw numerical parameters.  
 
 To build ForestClaw with the GeoClaw extension, you need to configure your build with the following configure flags. ::
 
