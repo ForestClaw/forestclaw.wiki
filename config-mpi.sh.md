@@ -4,7 +4,7 @@ Run this file as an executable ::
 
     $ cd $FCLAW
     $ wget https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh
-    $ chmod u+x config-dpi.sh
+    $ chmod u+x config-mpi.sh
 
 Configure ForestClaw ::
 
