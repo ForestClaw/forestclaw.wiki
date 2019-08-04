@@ -46,10 +46,7 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
 
 6.  Build ForestClaw ::
 
-     $ cd ../forestclaw-build    # or cd $FCLAW/forestclaw-build
      $ make -j4 V=0    # uses four processors, no verbose output
-
-   
 
 7. Install ForestClaw ::
 
