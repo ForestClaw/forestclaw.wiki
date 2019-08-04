@@ -39,13 +39,8 @@ Configure ForestClaw.
 
 Build ForestClaw.
 
+    $ make -j4 V=0
 
+Install ForestClaw
 
-
-
-    $ chmod u+x config-mpi.sh
-
-Configure ForestClaw. 
-
-    $ cd forestclaw-build
-    $ ../config-mpi.sh
+    $ make install
