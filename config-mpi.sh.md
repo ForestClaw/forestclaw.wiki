@@ -1,3 +1,4 @@
+```
 #!/usr/bin/env bash
 
 # Modify as needed
@@ -19,3 +20,4 @@
 #  use these additional commands if you build p4est separately.
 #  --with-p4est=$PATH_TO_P4EST/p4est-build-mpi/local
 #  --with-sc=$PATH_TO_P4EST/p4est-build-mpi/local
+```
