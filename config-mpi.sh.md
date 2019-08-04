@@ -1,5 +1,17 @@
 You can download this file [here](https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh).
 
+Run this file as an executable ::
+
+    $ cd $FCLAW
+    $ wget https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh
+    $ chmod u+x config-dpi.sh
+
+Configure ForestClaw ::
+
+    $ cd forestclaw-build
+    $ ../config-mpi.sh
+
+
 ```
 #!/usr/bin/env bash
 
