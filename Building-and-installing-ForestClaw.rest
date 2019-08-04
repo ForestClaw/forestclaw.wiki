@@ -2,10 +2,9 @@ For the instructions below, we assume that you have an environment variable ``FC
 
 Example : Create the ``FCLAW`` environment variable in bash that points to a super-directory where you will clone the ForestClaw repository ::
 
-   $ # Set environment variable needed for instructions below.
    $ cd
    $ mkdir fclaw-install
-   $ cd flaw-install
+   $ cd fclaw-install
    $ export FCLAW=$(pwd)
 
 The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used here to conveniently describe build      instructions.
