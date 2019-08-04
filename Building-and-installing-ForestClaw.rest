@@ -38,7 +38,7 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
       $ cd forestclaw-build
       $ ../forestclaw/configure --enable-mpi ---enable-clawpack
 
-      A more complete configuration file is `here <files/config-mpi.sh>`_.
+      A more complete configuration file is [[here|config-mpi.sh]].
 
 6.  Build ForestClaw ::
 
