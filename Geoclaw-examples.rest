@@ -14,13 +14,13 @@ Here are notable features of the GeoClaw extension of ForestClaw.
 
 To build ForestClaw with the GeoClaw extension, you need to configure your build with the following configure flags. ::
 
-   a. Configure for a **serial** build (no MPI required) ::
+   a. Configure for a *serial* build (no MPI required) ::
 
       $ cd $FCLAW      
       $ cd forestclaw-build
       $ ../forestclaw/configure --enable-geoclaw
 
-   b. Configure for a **parallel** build (requires MPI) ::
+   b. Configure for a *parallel* build (requires MPI) ::
 
       $ cd $FCLAW      
       $ cd forestclaw-build
