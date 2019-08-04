@@ -30,7 +30,7 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
     $ cd ..    # or cd $FCLAW
     $ mkdir forestclaw-build    
 
-5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  To build the GeoClaw example, see ``GeoClaw examples``. 
+5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  To build the GeoClaw example, see ``GeoClaw examples``. ::
 
       $ cd forestclaw-build
 
