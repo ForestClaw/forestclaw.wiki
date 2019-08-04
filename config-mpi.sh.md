@@ -1,3 +1,5 @@
+You can download this file [here](https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh).
+
 ```
 #!/usr/bin/env bash
 
