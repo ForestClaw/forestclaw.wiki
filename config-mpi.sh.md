@@ -1,3 +1,5 @@
+Cut and paste the code below and save it as ``$FCLAW/config-mpi.sh``.
+
 ```
 #!/usr/bin/env bash
 
@@ -21,12 +23,26 @@
 #  --with-sc=$PATH_TO_P4EST/p4est-build-mpi/local
 ```
 
-You can download this file [here](https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh).
-
-Run this file as an executable. 
+Alternatively, you can download this file [here](https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh), or download it directly using
 
     $ cd $FCLAW
     $ wget https://raw.githubusercontent.com/wiki/ForestClaw/forestclaw/files/config-mpi.sh
+
+Make this file executable. 
+
+    $ chmod u+x config-mpi.sh
+
+Configure ForestClaw. 
+
+    $ cd forestclaw-build
+    $ ../config-mpi.sh
+
+Build ForestClaw.
+
+
+
+
+
     $ chmod u+x config-mpi.sh
 
 Configure ForestClaw. 
