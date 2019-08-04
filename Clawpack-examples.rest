@@ -20,4 +20,4 @@ To run the ``swirl`` example in parallel, do the following ::
 
 These commands will run the ``swirl`` example, using the default options in the ``fclaw_options.ini`` file.  
 
-You can visualize the results using instructions from [here|Visualization].
+You can visualize the results using instructions from [[here|Visualization]].
