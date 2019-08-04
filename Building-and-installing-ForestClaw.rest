@@ -16,7 +16,7 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
 
 2. Clone and initialize ``p4est`` and ``sc`` submodules ::
 
-    $ cd $FCLAW/forestclaw
+    $ cd forestclaw
     $ git submodule init   
     $ git submodule update
  
@@ -34,13 +34,12 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
 
    a. Configure for a **serial** build (no MPI required) ::
 
-      $ # cd $FCLAW
-      $ cd forestclaw-build
+      $ cd $FCLAW/forestclaw-build
       $ ../forestclaw/configure --enable-clawpack
+
    b. Configure for a **parallel** build (requires MPI) ::
 
-      $ # cd $FCLAW
-      $ cd forestclaw-build
+      $ cd $FCLAW/forestclaw-build
       $ ../forestclaw/configure --enable-mpi ---enable-clawpack
 
       A more complete configuration file is [[here|config-mpi.sh]].
