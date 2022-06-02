@@ -27,29 +27,26 @@ The ``FCLAW`` variable is not needed to build or run ForestClaw, but is used her
  
 4.  Create build directory ::
 
-    $ cd $FCLAW
+    $ cd ..    # or cd $FCLAW
     $ mkdir forestclaw-build    
+    $ cd forestclaw-build
 
-5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  To build the GeoClaw example, see ``GeoClaw examples``. 
+5. Configure the build.  For this example, we will configure so that the suite of Clawpack examples is built.  To build the GeoClaw example, see ``GeoClaw examples``. ::
+
 
    a. Configure for a **serial** build (no MPI required) ::
 
-      $ cd $FCLAW/forestclaw-build
       $ ../forestclaw/configure --enable-clawpack
 
    b. Configure for a **parallel** build (requires MPI) ::
 
-      $ cd $FCLAW/forestclaw-build
       $ ../forestclaw/configure --enable-mpi ---enable-clawpack
 
       A more complete configuration file is [[here|config-mpi.sh]].
 
 6.  Build ForestClaw ::
 
-     $ cd $FCLAW/forestclaw-build
      $ make -j4 V=0    # uses four processors, no verbose output
-
-   
 
 7. Install ForestClaw ::
 

@@ -12,15 +12,17 @@ Here are notable features of the GeoClaw extension of ForestClaw.
   * The configuration file 'fclaw_options.ini' is used to specify the time stepping, refinement levels, output style and   
     GeoClaw numerical parameters.  
 
-To build ForestClaw with the GeoClaw extension, you need to configure your build with the following configure flags. ::
+To build ForestClaw with the GeoClaw extension, you need to configure your build with the following configure flags. 
 
    a. Configure for a **serial** build (no MPI required) ::
 
+      $ cd $FCLAW      
       $ cd forestclaw-build
       $ ../forestclaw/configure --enable-geoclaw
 
    b. Configure for a **parallel** build (requires MPI) ::
 
+      $ cd $FCLAW      
       $ cd forestclaw-build
       $ ../forestclaw/configure --enable-mpi ---enable-geoclaw
 
@@ -30,7 +32,6 @@ Once you have built ForestClaw, you will need to be sure the you can locate the
 executables from within the  applications directories.  To find the executables, set the
 following environment variable ::
     
-    $ export FCLAW=~/fclaw-code   # needed to navigate example instructions
     $ export FCLAW_BIN=$FCLAW/forestclaw-build/local/bin
 
 For the following, we will use the example ``bowl_radial``, which can be found in the
