@@ -16,6 +16,7 @@ You can download this file [here](https://raw.githubusercontent.com/wiki/ForestC
     F77=gfortran \
     FC=gfortran \
     FFLAGS="-O2 -cpp" \
+    LIBS="-lgortran" \
     --disable-shared
 
 
